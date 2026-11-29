@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone PRISMA 2020 Starter: Deterministic RIS and BibTeX Deduplication CLI",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Zero-dependency Python CLI for deterministic RIS and BibTeX record deduplication across PubMed, Scopus, Web of Science, and Embase exports for systematic reviews. Full PRISMA 2020 + RoB 2 toolkit: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "prisma2020",
+    "systematic-review",
+    "meta-analysis",
+    "bibtex",
+    "ris"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
