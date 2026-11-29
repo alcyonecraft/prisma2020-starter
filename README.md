@@ -1,5 +1,7 @@
 # Alcyone PRISMA 2020 & Systematic Review Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644478.svg)](https://doi.org/10.5281/zenodo.24644478)
+
 Zero-dependency RIS & BibTeX deduplication CLI (`dedup_records_lite.py`) for systematic reviews and meta-analyses.
 
 ![PRISMA 2020 Flowchart Preview](assets/prisma_preview.png)
